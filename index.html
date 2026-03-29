@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>Shipra Shahu Portfolio</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+	<link rel="stylesheet" href="css/animate.css">
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<link rel="stylesheet" href="css/aos.css">
+	<link rel="stylesheet" href="css/ionicons.min.css">
+	<link rel="stylesheet" href="css/flaticon.css">
+	<link rel="stylesheet" href="css/icomoon.css">
+	<link rel="stylesheet" href="css/style.css">
+	<style>
+		.about-mf .box-shadow-full {
+			padding-top: 4rem;
+			padding-bottom: 4rem;
+		}
+
+		.about-mf .about-img {
+			margin-bottom: 2rem;
+		}
+
+		.about-mf .about-img img {
+			margin-left: 10px;
+		}
+
+		.skill-mf .progress {
+			margin: .5rem 0 1.2rem 0;
+			border-radius: 0;
+			height: .7rem;
+		}
+
+		.skill-mf .progress .progress-bar {
+			height: .7rem;
+			background-color: #ffbd39;
+		}
+
+		#typing-animation {
+			position: relative;
+			font-size: 30px;
+			font-weight: bold;
+			color: rgb(255, 255, 255);
+			overflow: hidden;
+			white-space: nowrap;
+			animation: typing 3s steps(20, end) infinite;
+		}
+
+		#typing-animation:before {
+			content: "";
+			top: 0;
+			left: 0;
+			width: 0;
+			height: 100%;
+			background-color: #ccc;
+			animation: typing-cursor 0.5s ease-in-out infinite;
+		}
+
+		@keyframes typing {
+			from {
+				width: 0;
+			}
+
+			to {
+				width: 100%;
+			}
+		}
+
+		@keyframes typing-cursor {
+			from {
+				width: 5px;
+			}
+
+			to {
+				width: 0;
+			}
+		}
+
+		.zoom-effect {
+			overflow: hidden;
+			transition: transform 0.3s ease-out;
+		}
+
+		.zoom-effect:hover {
+			transform: scale(1.1);
+		}
+	</style>
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+		<div class="container">
+			<a class="navbar-brand" href="index.html">Shipra Shahu</a>
+			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
+				data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="oi oi-menu"></span> Menu
+			</button>
+			<div class="collapse navbar-collapse" id="ftco-nav">
+				<ul class="navbar-nav nav ml-auto">
+					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+					<li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+					<li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+	<section id="home-section" class="hero">
+		<div class="home-slider  owl-carousel">
+			<div class="slider-item ">
+				<div class="overlay"></div>
+				<div class="container">
+					<div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end"
+						data-scrollax-parent="true">
+						<div class="one-third js-fullheight order-md-last img"
+							style="background-image:url(images/bg_1.png);">
+							<div class="overlay"></div>
+						</div>
+						<div class="one-forth d-flex  align-items-center ftco-animate"
+							data-scrollax=" properties: { translateY: '70%' }">
+							<div class="text">
+								<span class="subheading">Hello!</span>
+								<h1 class="mb-4 mt-3">I'm <span>Shipra Shahu</span></h1>
+								<span id="typing-animation"></span>
+								<script>
+									const typingAnimationElement = document.getElementById('typing-animation');
+									const typingTexts = [
+										'React.js Developer',
+										'Frontend Engineer',
+										'JavaScript Enthusiast',
+										'Building Scalable Web Application',
+										'Crafting Responsive UI',
+
+									];
+									function playTypingAnimation(text) {
+										for (let i = 0; i < text.length; i++) {
+											setTimeout(() => {
+												typingAnimationElement.textContent += text[i];
+											}, i * 200);
+										}
+										setTimeout(() => {
+											typingAnimationElement.textContent = '';
+											playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+										}, text.length * 200);
+									}
+									playTypingAnimation(typingTexts[0]);
+								</script>
+								<br>
+								<br>
+								<p><a href="https://blinkirclone.onrender.com"
+										class="btn btn-primary py-3 px-4 mb-3 mb-md-0">Frontend Developer</a>
+									<a href="https://github.com/Shipra760"
+										class="btn btn-white btn-outline-white py-3 px-4">My works</a>
+								</p>
+							</div>
+						</div>
+						<div class="one-third  d-flex  align-items-center ftco-animate new-img"
+							data-scrollax=" properties: { translateY: '70%' }" >
+							<img src="images/my-img.jpeg" class="d-none d-md-inline" style="height: 24rem;
+    width: 100%;
+    object-fit: contain;
+    object-position: top;" alt="">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="ftco-about img ftco-section ftco-no-pb overflow-hidden" id="about-section">
+		<div class="container">
+			<div class="row">
+				<div class="row d-flex align-items-stretch">
+					<div class="col-md-6 col-lg-5 d-flex">
+						<div class="img-about img d-flex align-items-stretch">
+							<div class="overlay">
+								<div class="row align-items-center px-3  px-md-0">
+									<div class="col-sm-6 col-md-5">
+										<div class="about-img">
+											<img src="images/my-img.jpeg"
+												class="img-fluid rounded b-shadow-a w-100 mb-3" alt="">
+										</div>
+									</div>
+									<div class="col-sm-6 col-md-7">
+										<div class="about-info">
+											<p><span class="title-s">Name: </span> <span>Shipra Shahu</span></p>
+											<p><span class="title-s">Job Role: </span> <span>Frontend Developer</span>
+											</p>
+											<p><span class="title-s">Experience: </span> <span>6 Month</span></p>
+											<p><span class="title-s">Address: </span> <span>Sector 66, Noida ,
+													U.P</span></p>
+										</div>
+									</div>
+								</div>
+								<div class="skill-mf px-3  px-md-0">
+									<h2 class="fs-4 fw-bold">Skills</h2>
+									<span>HTML, CSS, JavaScript</span> <span class="pull-right">80%</span>
+									<div class="progress">
+										<div class="progress-bar" style="width:90%"></div>
+									</div>
+									<span>React</span> <span class="pull-right">80%</span>
+									<div class="progress">
+										<div class="progress-bar" style="width:85%"></div>
+									</div>
+									<span>Node.js & Express</span> <span class="pull-right">55%</span>
+									<div class="progress">
+										<div class="progress-bar" style="width:55%"></div>
+									</div>
+									<span>MongoDB</span> <span class="pull-right">50%</span>
+									<div class="progress">
+										<div class="progress-bar" style="width:60%"></div>
+									</div>
+									<span>Git / Version Control</span> <span class="pull-right">70%</span>
+									<div class="progress">
+										<div class="progress-bar" style="width:70%"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5 px-3  px-md-0">
+						<div class="row justify-content-start pb-3 px-3  px-md-0">
+							<div class="col-md-12 heading-section ftco-animate">
+								<h1 class="big">About</h1>
+								<h2 class="mb-4">About Me</h2>
+								<p>Front-End / MERN Stack Developer with 6 months of hands-on industry experience,
+									specializing in building responsive, user-friendly web applications. Strong
+									proficiency in HTML, CSS, JavaScript, and React, with foundational knowledge of
+									Node.js, Express, and MongoDB. Experienced in converting UI/UX designs into
+									high-quality code, optimizing performance, and collaborating with teams using Git &
+									Agile practices.</p>
+								<ul class="about-info mt-4 px-md-0 px-2">
+									<li class="d-flex"><span>Profile:</span> <span>Front-End / MERN Stack
+											Developer</span></li>
+									<li class="d-flex"><span>Domain:</span>
+										<span>Web Development, Responsive Design</span>
+									</li>
+									<li class="d-flex"><span>Education:</span>
+										<span>Bachelor of Technology</span>
+									</li>
+									<li class="d-flex"><span>Languages:</span>
+										<span>English, Hindi</span>
+									</li>
+									<li class="d-flex"><span>Frontend Skills:</span>
+										<span>HTML5, CSS3, JavaScript (ES6+), React, Redux</span>
+									</li>
+									<li class="d-flex"><span>Backend Basic:</span>
+										<span>Node.js, Express.js, MongoDB (CRUD, REST APIs)</span>
+									</li>
+									<li class="d-flex"><span>Tools &amp; Workflow:</span>
+										<span>Git/GitHub, VS Code, Figma</span>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<div class="align-items-center counter-wrap d-flex fadeInUp ftco-animate ftco-animated justify-content-center justify-content-md-start mt-md-3 mx-auto px-3 px-md-0">
+							<div class="text">
+								<p><a href="https://www.linkedin.com/in/shipra-shahu-9399a6273/"
+										class="btn btn-primary py-3 px-3">LinkedIn</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="ftco-section ftco-no-pb" id="resume-section">
+		<div class="container">
+			<div class="row justify-content-center pb-5">
+				<div class="col-md-10 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Resume</h1>
+					<h2 class="mb-4">Resume</h2>
+					<p>
+						Front-End / MERN Stack Developer with 6 months of practical experience in building responsive,
+						user-friendly web applications. Skilled in HTML, CSS, JavaScript, React, and basic backend
+						development with Node.js, Express, and MongoDB. Passionate about crafting clean UI/UX,
+						integrating APIs, and continuously expanding full-stack capabilities.
+					</p>
+				</div>
+			</div>
+			<div class="row">
+				<h1 class="big-4">Experience</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+			<div class="row">
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">June 2025 - December 2025</span>
+						<h2>Web Developer Intern</h2>
+						<span class="position">Frontend Developer</span>
+						<p class="mt-4">
+							Nestocast Media Solutions Pvt. Ltd., Sector 10
+						<ul>
+							<li>Developed responsive, pixel-perfect web pages using <strong>HTML5</strong> and
+								<strong>CSS3</strong>.
+							</li>
+							<li>Implemented interactive features with <strong>JavaScript (ES6+)</strong> and
+								<strong>jQuery</strong>.
+							</li>
+							<li>Built reusable UI components and managed state with <strong>React</strong>.</li>
+							<li>Ensured cross-browser compatibility and optimized performance for faster load times.
+							</li>
+							<li>Worked closely with the design team to translate Figma/PSD layouts into functional web
+								interfaces.</li>
+						</ul>
+						</p>
+					</div>
+				</div>
+			</div>
+			<br>
+			<br>
+			<div class="row">
+				<h1 class="big-4">Education</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+			<div class="row">
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">2020-2024</span>
+						<h2>Bachelor of Technology</h2>
+						<span class="position">Veer Bahadur Singh Purvanchal University, Jaunpur</span>
+						<p class="mt-4">Percentage: 82%</p>
+					</div>
+				</div>
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">2018-2020</span>
+						<h2>Higher Secondary School</h2>
+						<span class="position">S.S. Public School</span>
+						<p class="mt-4">Percentage: 57%</p>
+					</div>
+				</div>
+			</div>
+			<div class="row justify-content-center mt-5">
+				<div class="col-md-6 text-center ftco-animate">
+					<p>
+						<a href="https://drive.google.com/uc?export=download&id=1MwMBLoHkZUe81h_Z6GgcKjPm0Cihvr9o"
+							class="btn btn-primary py-4 px-5" download>
+							Download CV
+						</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="ftco-section" id="project-section">
+		<div class="container">
+			<div class="row justify-content-center mb-5 pb-5">
+				<div class="col-md-7 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Projects</h1>
+					<h2 class="mb-4">Projects</h2>
+					<p>Below are the sample projects developed using React, HTML, CSS, and MVC architecture.</p>
+				</div>
+			</div>
+			<div class="row d-flex">
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://github.com/Shipra760/list" class="block-20 zoom-effect"
+							style="background-image: url('images/pic1.jpg');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/Shipra760/list">Form Using HTML, CSS, JS</a>
+							</h3>
+							<p>
+								Built a responsive form using HTML, CSS, and JavaScript to add, edit, and delete data
+								records efficiently.
+							</p>
+
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://github.com/Shipra760/Blinkirclone" class="block-20 zoom-effect"
+							style="background-image: url('images/pic2.jpg');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/Shipra760/Blinkirclone">BlinkitClone Using
+									React.js</a></h3>
+							<p>
+								Built a responsive Blinkit clone using React.js with cart, product browsing, and
+								category-wise filtering features.
+							</p>
+
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry">
+						<a href="https://github.com/Shipra760/Add-Information-using-MVC" class="block-20 zoom-effect"
+							style="background-image: url('images/addinfo.jpg');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/Shipra760/Add-Information-using-MVC">Add
+									Information using MVC Pattern</a></h3>
+							<p>
+								Created a web application using the MVC pattern to add, update, and manage user
+								information efficiently with clean separation of concerns.
+							</p>
+
+						</div>
+					</div>
+				</div>
+			</div>
+			<br>
+			<div class="row d-flex justify-content-center">
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://github.com/Shipra760/enhanced" class="block-20 zoom-effect"
+							style="background-image: url('images/enhanced.jpg');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/Shipra760/enhanced">AI Enhanced Image Using
+									React.js</a></h3>
+							<p>
+								Developed an image enhancement tool in React.js that uses AI to improve image quality.
+							</p>
+
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://github.com/Shipra760/Form-Using-MVC-Database-" class="block-20 zoom-effect"
+							style="background-image: url('images/form.jpg');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/Shipra760/Form-Using-MVC-Database-">Form
+									Using MVC</a></h3>
+							<p>
+								Created an MVC-based form that logs submitted data to the console upon submission.
+							</p>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+		<div class="container">
+			<div class="row d-md-flex align-items-center">
+				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+					<div class="block-18">
+						<div class="text text-center">
+							<strong class="number" data-number="7">0</strong>
+							<span>Successful Achievements</span>
+						</div>
+					</div>
+				</div>
+				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+					<div class="block-18">
+						<div class="text text-center">
+							<strong class="number" data-number="10">0</strong>
+							<span>Completed Projects</span>
+						</div>
+					</div>
+				</div>
+				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+					<div class="block-18">
+						<div class="text text-center">
+							<strong class="number" data-number="120">0</strong>
+							<span>Hours of Learning</span>
+						</div>
+					</div>
+				</div>
+				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+					<div class="block-18">
+						<div class="text text-center">
+							<strong class="number" data-number="50">0</strong>
+							<span>Skills Developed</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+			<div class="container">
+				<div class="row justify-content-center">
+					<div class="col-md-7 ftco-animate text-center">
+						<h2>More projects on<span> Github </span> </h2>
+						<div class="heading">
+							<h4> I love to solve business problems &amp; uncover hidden data stories </h4>
+							<br>
+							<p><a href="https://github.com/Shipra760/" class="btn btn-primary py-3 px-5">GitHub</a></p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+		<div class="container">
+			<div class="row justify-content-center mb-5 pb-3">
+				<div class="col-md-7 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Contact</h1>
+					<h2 class="mb-4">Contact Me</h2>
+					<p>Below are the details to reach out to me!</p>
+				</div>
+			</div>
+			<div class="row d-flex contact-info mb-5">
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="align-self-stretch box p-4 text-center">
+						<div class="icon d-flex align-items-center justify-content-center">
+							<span class="icon-map-signs"></span>
+						</div>
+						<h3 class="mb-4">Address</h3>
+						<p>New Delhi, India</p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="align-self-stretch box p-4 text-center">
+						<div class="icon d-flex align-items-center justify-content-center">
+							<span class="icon-phone2"></span>
+						</div>
+						<h3 class="mb-4">Contact Number</h3>
+						<p><a href="tel://6306616775">+ 91 6306616775</a></p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="align-self-stretch box p-4 text-center">
+						<div class="icon d-flex align-items-center justify-content-center">
+							<span class="icon-paper-plane"></span>
+						</div>
+						<h3 class="mb-4">Email Address</h3>
+						<p><a href="mailto:info@yoursite.com">shahushipra@gmail.com</a></p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="align-self-stretch box p-4 text-center">
+						<div class="icon d-flex align-items-center justify-content-center">
+							<span class="icon-globe"></span>
+						</div>
+						<h3 class="mb-4">Download Resume</h3>
+						<p><a href="#">resumelink</a></p>
+					</div>
+				</div>
+				<div class="container">
+					<br>
+					<br>
+					<br>
+					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+						<li class="ftco-animate normal-txt">Find me on </li>
+						<li class="ftco-animate"><a href="https://www.linkedin.com/in/shipra-shahu-9399a6273/"><span
+									class="icon-linkedin"></span></a></li>
+						<li class="ftco-animate"><a href="https://github.com/Shipra760/"><span
+									class="icon-github"></span></a></li>
+					</ul>
+					<br>
+				</div>
+			</div>
+	</section>
+	<footer class="ftco-footer ftco-section">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 text-center">
+					<p>
+						Copyright &copy;
+						<script>document.write(new Date().getFullYear());</script> All rights reserved <i
+							class="icon-heart color-danger" aria-hidden="true"></i>
+					</p>
+				</div>
+			</div>
+		</div>
+	</footer>
+	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
+			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
+				stroke="#F96D00" />
+		</svg></div>
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery-migrate-3.0.1.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.easing.1.3.js"></script>
+	<script src="js/jquery.waypoints.min.js"></script>
+	<script src="js/jquery.stellar.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<script src="js/aos.js"></script>
+	<script src="js/jquery.animateNumber.min.js"></script>
+	<script src="js/scrollax.min.js"></script>
+	<script src="js/main.js"></script>
+</body>
+
+</html>
